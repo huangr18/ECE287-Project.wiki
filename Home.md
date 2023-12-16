@@ -50,9 +50,11 @@ Conclusion:
 > button should be debounce
 
 2. vga_driver_memory_double_buf
-> on line 292 we tried to pass in the x position for player and tried to see if the value was pass correctly in line 479
+> on line 292 we tried to pass in the x position for player and tried to see if the value was pass correctly in line 479, the value change quickly -> might be some debounce problem
+
+> need to change line 477 from manual write to auto write to match the space_invader.v frame
 
 
 Citations from which design elements are borrowed from in and out of class:
 
-module vga_driver_memory_double_buf is from Dr. Peter Jamieson
+module vga_driver_memory_double_buf is provided from Dr. Peter Jamieson
