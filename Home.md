@@ -1,4 +1,4 @@
-Welcome to the ECE287-Project wiki!
+Welcome to the ECE287-Project wiki! Ren Yung Huang and Justin Ward
 
 
 High Level Description of the problem:
@@ -25,27 +25,34 @@ Enemy:
 
 State:
 
-a) START:
+1. START:
 Waiting for user to press the start button(KEY[2]) to start the game
 
-b) START_GAME:
+2. START_GAME:
 Checking if the user hit all enemy or user die, if the user hit all enemy state goes to PLAYER_WIN, if user die state goes to ENEMY_WIN. 
 
-c) PLAYER_WIN:
+3. PLAYER_WIN:
 Goes to win state
 
-d) ENEMY_WIN:
+4. ENEMY_WIN:
 Goes to GAME_OVER state
 
-e) WIN:
+5. WIN:
 Draw a YOU WIN screen -> if start button(KEY[2]) was press -> goes to START state
 
-f) GAME_OVER:
+6. GAME_OVER:
 Draw a GAME OVER screen -> if start button(KEY[2]) was press -> goes to START state
 
-Conclusion:
+Conclusion: 
+1. The space_invader.v code should be improved: 
+> enemy shoud have to wait some second to move to another position
 
+> button should be debounce
 
-Picture of design and how it works:
+2. vga_driver_memory_double_buf
+> on line 292 we tried to pass in the x position for player and tried to see if the value was pass correctly in line 479
+
 
 Citations from which design elements are borrowed from in and out of class:
+
+module vga_driver_memory_double_buf is from Dr. Peter Jamieson
